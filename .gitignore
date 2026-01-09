@@ -13,3 +13,8 @@ venv.bak/
 !package.json
 .vscode/
 .idea/
+demo_beliefs.json
+list_models.py
+*.key
+*.token
+
