@@ -58,6 +58,7 @@ print(audit['status'])  # 'healthy' | 'issues_found' | 'critical'
 Set one of these environment variables:
 - `OPENAI_API_KEY` - For GPT models
 - `ANTHROPIC_API_KEY` - For Claude models
+- `GOOGLE_API_KEY` - For Gemini models
 
 ## Running the Demo
 
@@ -76,6 +77,4 @@ belief_guard/
 └── agent.py         # Main agent wrapper
 ```
 
-## License
 
-MIT
